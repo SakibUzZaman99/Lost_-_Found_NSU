@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "935120187044",
+    "project_id": "nsu-lost-and-found",
+    "storage_bucket": "nsu-lost-and-found.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:935120187044:android:4d83dee170f74dddadc031",
+        "android_client_info": {
+          "package_name": "com.example.nsulostandfound"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6ZcNxO1Dya_VHr5JuNtjcpfR8UbnLlck"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
